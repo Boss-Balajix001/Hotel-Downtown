@@ -1,0 +1,203 @@
+body{
+     background-image:
+        linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("https://tse4.mm.bing.net/th/id/OIP.SuaSGwMcsTzl1MI9wJnwSAAAAA?r=0&pid=ImgDet&w=177&h=177&c=7&o=7&rm=3");
+}
+.nav-item {
+    font-size: medium;
+    font-weight: 500;
+    color: #092834;
+    border-radius: 10px;
+    
+text-decoration: none;
+}
+.navbar{
+    background-color: #66B032;
+    
+}
+.nav-item:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.nav-btn  {
+    font-weight: 500 !important;
+    color: #092834 !important;
+    border-color: #092834 !important;
+    position: relative !important;
+    background: #7FBD32 !important;
+}
+
+.nav-btn:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    background-color: #092834 !important;
+    color: #66B032 !important;
+}
+.tablet{
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+background: linear-gradient(
+    90deg,
+    #072936,
+    #0A4354,
+    #14657A,
+    #2A8BB3,
+    #5CB9D6
+);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    transition:.3s;
+    text-align: center;
+    color: white;
+}
+.card{
+    border-radius: 15px !important;
+    border-color: transparent !important;
+     box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+footer{
+    background-color:#092834;
+    color: white;
+}
+
+.footer-logo{
+    transform:scale(1.2);
+}
+
+footer a{
+    text-decoration:none;
+}
+
+/* ---------- Quick Links ---------- */
+
+.quick-links a{
+    display:block;
+    color:white;
+    padding:8px 0;
+    transition:.35s;
+}
+
+.quick-links a:hover{
+    color:#CBE432;
+    padding-left:12px;
+}
+
+.quick-links a i{
+    transition:.35s;
+}
+
+.quick-links a:hover i{
+    transform:translateX(6px);
+}
+
+/* ---------- Services ---------- */
+
+.services p{
+    cursor:pointer;
+    transition:.35s;
+}
+
+.services p:hover{
+    color:#CBE432;
+    transform:translateX(12px);
+}
+
+.services p i{
+    transition:.35s;
+}
+
+.services p:hover i{
+    transform: scale(1.2);
+}
+
+/* ---------- Contact ---------- */
+
+footer .fa-location-dot,
+footer .fa-phone,
+footer .fa-envelope,
+footer .fa-clock{
+    transition:.35s;
+}
+
+footer p:hover .fa-location-dot,
+footer p:hover .fa-phone,
+footer p:hover .fa-envelope,
+footer p:hover .fa-clock{
+    color:#CBE432 !important;
+    transform:scale(1.2);
+}
+
+/* ---------- Social Icons ---------- */
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    border:1px solid #555;
+    border-radius:50%;
+    margin-left:10px;
+    transition:.35s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-5px);
+    border-color:#CBE432;
+}
+
+/* ---------- Logo ---------- */
+
+.footer-logo:hover{
+    transform:scale(1.3) ;
+    transition:.4s;
+}
+
+
+.fa-facebook-f:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-instagram:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-linkedin-in:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-x-twitter:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.card-body{
+    background-color: #ECF2BA;
+}
+.modal-content{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.modal-body{
+    background:#ECF2BA;
+}
+
+.modal .form-control,
+.modal .form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+.modal .form-control:focus,
+.modal .form-select:focus{
+    border-color:#66B032;
+    box-shadow:0 0 8px rgba(102,176,50,.35);
+}

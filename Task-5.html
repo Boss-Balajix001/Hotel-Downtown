@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Task-5.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" href="downtown.png">
+    <title>Hotel Downtown</title>
+</head>
+
+<body style="font-family: Saira Stencil;">
+
+    <header class=" border-bottom border-white" style="background-color: #092834;color: #7FBD32;">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div class="contact p-3 d-flex">
+                <div><i class="fa-solid fa-phone" style="color: #CBE432"></i>
+                    <span> 7358296892</span>
+                </div>
+                <div><i class="fa-solid fa-envelope ps-4" style="color: #CBE432"></i>
+                    <span> balajiofficial@gmail.com</span>
+                </div>
+            </div>
+
+            <div class="follow">
+                <i class="fa-brands fa-facebook-f ps-3 fs-5"></i>
+                <i class="fa-brands fa-instagram  ps-3  fs-5"></i>
+                <i class="fa-brands fa-x-twitter  px-3  fs-5"></i>
+                <i class="fa-brands fa-linkedin-in pe-3 fs-5"></i>
+            </div>
+    </header>
+    <!-- nav-start -->
+    <nav class="navbar navbar-expand-lg py-0 position-sticky top-0 z-3 " style="height: 75px;">
+        <div class="container-fluid mt-0">
+            <div class="navbar-brand "><a href="#">
+                    <img src="downtown.png" width="125"
+                        style="transform: scale(1.1);padding-left: 10px;padding-top: 5px;">
+                </a></div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item px-4"><a href="Task-5.html" class="nav-item">Home</a></li>
+                    <li class="nav-item px-4"><a href="about.html" class="nav-item">Menu</a></li>
+                    <li class="nav-item px-4"><a href="info.html" class="nav-item">Info</a></li>
+                    <li class="nav-item px-4"><a href="contact-us2.html" class="nav-item">Contact</a></li>
+                    <li> <button class="btn nav-btn mx-4"
+        data-bs-toggle="modal"
+        data-bs-target="#bookingModal">
+    Book Now
+</button> </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="darkcarousel" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#darkcarousel" data-bs-slide-to="0" aria-label="Slide 1"
+                class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#darkcarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#darkcarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="indian.png" class="d-block w-100 crsl-img" alt="Indian food">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="crsl-tag">INDIAN FOODS</h5>
+                    <button class="btn nav-btn ms-2 mb-1">Order Now</button>
+                </div>
+            </div>
+            <div class="carousel-item " data-bs-interval="10000">
+                <img src="chinease.png" class="d-block w-100 crsl-img" alt="chinese food">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="crsl-tag">CHINEASE FOODS</h5>
+                    <button class="btn nav-btn ms-2 mb-1">Order Now</button>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="10000">
+                <img src="arabic.png" class="d-block w-100 crsl-img" alt="arabic food">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="crsl-tag">ARABIC FOODS</h5>
+                    <button class="btn nav-btn ms-2 mb-1">Order Now</button>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#darkcarousel" data-bs-slide="prev">
+            <span class="arrow-circle">
+                <i class="fa-solid fa-chevron-left"></i>
+            </span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#darkcarousel" data-bs-slide="next">
+            <span class="arrow-circle">
+                <i class="fa-solid fa-chevron-right"></i>
+            </span>
+        </button>
+    </div>
+    <!-- owl-carousel - popular dishes -->
+
+    <section class="py-5">
+        <div class="container-fluid ">
+            <div class="h2 text-center" style="color:#3A7361;">OUR POPULAR DISHES</div>
+            <div class="owl-carousel owl-theme pt-2">
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://th.bing.com/th/id/OIP.R9doZBpxgF2H313gJIyujAHaFc?w=234&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+                                class="card-img-top">
+                            <span class="price">₹30</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">IDLY</h5>
+                            <p style="font-family: Cormorant Upright">Traditional breakfast</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://thumbs.dreamstime.com/b/homemade-dosa-dhosa-masala-plain-maisuri-ghee-roast-chutney-sambar-banana-leaf-isolated-south-indian-breakfast-205193390.jpg"
+                                class="card-img-top"><span class="price">₹60</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">Dosai</h5>
+                            <p style="font-family: Cormorant Upright">Tamil People's Favourite one</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://img.freepik.com/premium-photo/chapathi-with-vegetable-curry_931559-307.jpg?w=2000"
+                                class="card-img-top"><span class="price">₹40</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">CHAPPATI</h5>
+                            <p style="font-family: Cormorant Upright">North Indians Fovourtie</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://www.bing.com/th/id/OIP.Cd2R4bIkI2Kjp9Hjw8UKSAHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"
+                                class="card-img-top"><span class="price">₹30</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">POORI</h5>
+                            <p style="font-family: Cormorant Upright">Wheat Fried Breakfats</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.IsIVjoD-RPI1jbMwJczZxQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+                                class="card-img-top"><span class="price">₹150</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">BIRYANI</h5>
+                            <p style="font-family: Cormorant Upright">Most selling Non-Veg food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://img.freepik.com/premium-photo/traditional-south-indian-meal-food-served-big-banana-leaf-food-platter-complete-thali_747653-1873.jpg?w=2000"
+                                class="card-img-top"><span class="price">₹120</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">INDIAN MEALS</h5>
+                            <p style="font-family: Cormorant Upright">Regula indian lunch</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.nlOfL1Qk-WtwANPhZhQCUgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+                                class="card-img-top"><span class="price">₹199</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">PIZZA</h5>
+                            <p style="font-family: Cormorant Upright">cheesy & Delicious</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.0PNIE9JoLv8qc4vP70lPLgHaEo?rs=1&pid=ImgDetMain&o=7&rm=3"
+                                class="card-img-top"><span class="price">₹149</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">Burger</h5>
+                            <p style="font-family: Cormorant Upright">Quick Tasty Snack</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://t4.ftcdn.net/jpg/03/05/35/65/360_F_305356563_RjpA8bNIfjd2s78JpTt3Ed6hKWPUBOwS.jpg"
+                                class="card-img-top"><span class="price">₹30</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">PAANI POORI</h5>
+                            <p style="font-family: Cormorant Upright">Popular Indian Snack</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="card">
+                        <div class="price-box">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.JrVyWF6lYlc_4Bx-xcxFIwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+                                class="card-img-top"><span class="price">₹249</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="food-name">JUMBO MEAL</h5>
+                            <p style="font-family: Cormorant Upright">Our Signature Food</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- why choose us -->
+    <section>
+        <div class="container-fluid">
+            <div class="h3 text-center" style="color:#3A7361;">WHY CHOOSE US</div>
+            <div class="row ">
+                <div class="col-md-4 py-3">
+                    <div class="service p-2 d-flex align-items-center">
+                        <i class="fa-solid fa-hand-sparkles pe-3 fa-3x" style="color: #3A7361;"></i>
+                        <i class="fa-solid fa-hand-sparkles clone" style="color: #3A7361;"></i>
+                        <div class="py-3">
+                            <h4 class="food-name">Fresh Ingredient</h4>
+                            <p style="font-family: Cormorant Upright">Perfect Taste
+                                We source the finest ingredients every day.
+                                Our chefs transform into culinary delights.
+                                Enjoy freshness & flavor in every meal.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 py-4">
+                    <div class="service p-2 d-flex align-items-center">
+                        <i class="fa-solid fa-truck-fast pe-3 fa-3x" style="color: #3A7361;"></i>
+                        <i class="fa-solid fa-truck-fast clone" style="color: #3A7361;"></i>
+                        <div class="py-3">
+                            <h4 class="food-name">Fast Delivery</h4>
+                            <p style="font-family: Cormorant Upright">Fast Delivery
+                                Hot and fresh, delivered with care.
+                                Quick service without compromising quality.
+                                Enjoy your favorite meals right on time.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 py-4">
+                    <div class="service p-2 d-flex align-items-center">
+                        <i class="fa-solid fa-award pe-3 fa-3x" style="color: #3A7361;"></i>
+                        <i class="fa-solid fa-award clone" style="color: #3A7361;"></i>
+                        <div class="py-3">
+                            <h4 class="food-name">Best Quality</h4>
+                            <p style="font-family: Cormorant Upright">Best Quality
+                                Prepared with premium ingredients every day.
+                                Maintaining the highest standards of taste and hygiene.
+                                Serving excellence in every delicious meal.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="col-md-4">Fast Delivery</div>
+      <div class="col-md-4">Best Quality</div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- customer - review - owl -->
+    <section>
+        <div class="container-fluid py-5">
+            <div class="h2 text-center pb-2" style="color:#3A7361">CUSTOMER'S VIEW</div>
+            <div class="owl-carousel owl-theme">
+
+                <div class="item customer">
+                    <div class="text-center pb-2">
+                        <i class="fa-solid fa-circle-user fa-4x" style="color: #3A7361;"></i>
+                        <h5>M.S.Dhonni</h5>
+                    </div>
+                    <p style="font-size: medium;font-family: Cormorant Upright">"The food was absolutely delicious, and
+                        every dish tasted fresh. The
+                        staff was friendly, and the service was excellent. I'll definitely visit again!"
+                        "A perfect place to enjoy quality food with family and friends."</p>
+                </div>
+
+                <div class="item customer">
+                    <div class="text-center pb-2">
+                        <i class="fa-solid fa-circle-user fa-4x" style="color:#3A7361;"></i>
+                        <h5>V.Kholi</h5>
+                    </div>
+                    <p style="font-size: medium;font-family: Cormorant Upright">"The food was absolutely delicious, and
+                        every dish tasted fresh. The
+                        staff was friendly, and the service was excellent. I'll definitely visit again!"
+                        "A perfect place to enjoy quality food with family and friends."</p>
+                </div>
+
+                <div class="item customer">
+                    <div class="text-center pb-2">
+                        <i class="fa-solid fa-circle-user fa-4x" style="color:#3A7361;"></i>
+                        <h5>H.Pandya</h5>
+                    </div>
+                    <p style="font-size: medium;font-family: Cormorant Upright">"The food was absolutely delicious, and
+                        every dish tasted fresh. The
+                        staff was friendly, and the service was excellent. I'll definitely visit again!"
+                        "A perfect place to enjoy quality food with family and friends."</p>
+                </div>
+
+                <div class="item customer">
+                    <div class="text-center pb-2">
+                        <i class="fa-solid fa-circle-user fa-4x" style="color: #3A7361;"></i>
+                        <h5>R.Sharma</h5>
+                    </div>
+                    <p style="font-size: medium;font-family: Cormorant Upright">"The flavors were authentic, and every
+                        meal was prepared to
+                        perfection. The staff made us feel welcome, and the overall experience was fantastic."
+                        "This restaurant truly sets the standard for taste and service."</p>
+                </div>
+
+                <div class="item customer">
+                    <div class="text-center pb-2">
+                        <i class="fa-solid fa-circle-user fa-4x" style="color: #3A7361;"></i>
+                        <h5>J.Bhumra</h5>
+                    </div>
+                    <p style="font-size: medium;font-family: Cormorant Upright">"Fresh ingredients, excellent taste, and
+                        prompt delivery. This has
+                        become our family's favorite restaurant. Looking forward to ordering again!"
+                        "Every order exceeds our expectations with freshness and quality."</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation form -->
+    <section>
+        <div class="container pb-5">
+            <div class="card">
+                <div class="reg card-body">
+                    <h2 class="food-name text-center">REGISTER</h2>
+                    <form action="" method="post">
+
+                        <div class="row">
+                            <div class="col-md-6 pb-3">
+                                <label for="fname" class="food-name form-label fw-bolder">First Name:</label>
+                                <input type="text" id="fname" class="form-control" placeholder="Enter First Name">
+                            </div>
+
+                            <div class="col-md-6 pb-3">
+                                <label for="lname" class="food-name form-label fw-bolder">Last Name:</label>
+                                <input type="text" id="lname" class="form-control" placeholder="Enter Last Name">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 pb-3">
+                                <label for="mail" class="food-name form-label fw-bolder">Email:</label>
+                                <input type="email" id="mail" class="form-control" placeholder="Enter Your Email ID">
+                            </div>
+
+                            <div class="col-md-6 pb-3">
+                                <label for="phone" class="food-name form-label fw-bolder">Phone:</label>
+                                <input type="number" id="phone" class="form-control"
+                                    placeholder="Enter Your Phone Number">
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 pb-3">
+                                <label for="person" class="food-name form-label fw-bolder">Persons:</label>
+                                <select class="form-select" id="guests" name="guests">
+                                    <option selected disabled>Select Number Of Persons</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 pb-3">
+                                <label for="date" class="food-name form-label fw-bolder">Date:</label>
+                                <input type="date" id="date" class="form-control" placeholder="Select Date">
+                            </div>
+                            <div class="col-md-6 pb-3">
+                                <label for="time" class="food-name form-label fw-bolder">Time:</label>
+                                <input type="time" id="" class="form-control" placeholder="Select Time">
+                            </div>
+                            <div class="col-md-6 pb-3">
+                                <label class=" food-name form-label d-block fw-bolder">Hall Type:</label>
+
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="hallType" id="ac" value="AC"
+                                        style="padding:0px">
+                                    <label class="form-check-label fw-bolder" for="ac">AC</label>
+                                </div>
+
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="hallType" id="nonac"
+                                        value="Non-AC" style="padding:0px">
+                                    <label class="form-check-label fw-bolder" for="nonac">Non-AC</label>
+                                </div>
+                            </div>
+                        </div>
+                        <center><button class="btn my-3 nav-btn">SUBMIT</button></center>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-6">
+
+                    <img src="downtown.png" width="150" class="mb-3 footer-logo">
+
+                    <p>
+                        Downtown Hotel offers luxurious rooms, delicious cuisine, exceptional
+                        hospitality, and unforgettable experiences. Every stay is designed
+                        to provide comfort, elegance, and lasting memories.
+                    </p>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 quick-links" style="color: #CBE432">
+
+                    <h4 class=" mb-3">Quick Links</h4>
+
+                    <a href="Task-5.html">
+                        <i class="fa-solid fa-angle-right me-2"></i>Home
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-solid fa-angle-right me-2"></i>Menu
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-solid fa-angle-right me-2"></i>Gallery
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-solid fa-angle-right me-2"></i>Reservation
+                    </a>
+
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6 services">
+
+                    <h4 class="mb-3" style="color: #CBE432;">Our Services</h4>
+
+                    <p><i class="fa-solid fa-utensils me-2"></i>Fine Dining</p>
+                    <p><i class="fa-solid fa-truck-fast me-2"></i>Fast Delivery</p>
+                    <p><i class="fa-solid fa-cake-candles me-2"></i>Birthday Parties</p>
+                    <p><i class="fa-solid fa-champagne-glasses me-2"></i>Family Events</p>
+
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+
+                    <h4 class="mb-3" style="color: #CBE432">Contact Us</h4>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot me-2"></i>
+                        Mylapore, Chennai - 600120
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone me-2"></i>
+                        +91 73582 96892
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope me-2"></i>
+                        info@downtownhotel.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-clock me-2"></i>
+                        Mon - Sun : 9:00 AM - 11:00 PM
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    © <span id="year"></span>
+                    <strong>Downtown Hotel</strong>.
+                    All Rights Reserved.
+                </div>
+
+                <div class="col-md-6 text-center text-md-end social-icons">
+
+                    <a href="#"><i class="fa-brands fa-facebook-f" style="color: #CBE432"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram " style="color: #CBE432"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter " style="color: #CBE432"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in" style="color: #CBE432"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header text-white" style="background:#092834;">
+                <h4 class="modal-title">
+                    <i class="fa-solid fa-calendar-check me-2"></i>
+                    Book Your Table
+                </h4>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body" style="background:#ECF2BA;">
+
+                <form id="bookingForm">
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">First Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Last Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Time</label>
+                            <input type="time" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Guests</label>
+
+                            <select class="form-select" required>
+                                <option value="">Select Guests</option>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                                <option>5</option>
+                                <option>6+</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Hall Type</label>
+
+                            <select class="form-select" required>
+                                <option value="">Select Hall</option>
+                                <option>AC Hall</option>
+                                <option>Non AC Hall</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn nav-btn w-100">
+                        Confirm Booking
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script>
+    $(document).ready(function () {
+        $(".owl-carousel").owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: true,
+            dots: true,
+            autoplay: true,
+            autoplayTimeout: 3000,
+            navText: [
+                '<i class="fa-solid fa-chevron-left"></i>',
+                '<i class="fa-solid fa-chevron-right"></i>'
+            ],
+            responsive: {
+                0: {
+                    items: 1
+                },
+                768: {
+                    items: 2
+                },
+                992: {
+                    items: 3
+                },
+                1200: {
+                    items: 4
+                }
+            }
+        });
+    });
+</script>
+<script>
+const bookingForm = document.getElementById("bookingForm");
+
+bookingForm.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const modal = bootstrap.Modal.getInstance(
+        document.getElementById("bookingModal")
+    );
+
+    modal.hide();
+
+    setTimeout(function(){
+
+        alert("✅ Your table has been booked successfully!\n\nThank you for choosing Downtown Hotel.");
+
+        bookingForm.reset();
+
+    },300);
+
+});
+</script>
+</html>

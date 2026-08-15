@@ -1,0 +1,504 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+     background-image:
+        linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("https://tse4.mm.bing.net/th/id/OIP.SuaSGwMcsTzl1MI9wJnwSAAAAA?r=0&pid=ImgDet&w=177&h=177&c=7&o=7&rm=3");
+}
+.nav-item {
+    font-size: medium;
+    font-weight: 500;
+    color: #092834;
+    border-radius: 10px;
+    
+text-decoration: none;
+}
+.navbar{
+    background-color: #66B032;
+    
+}
+.nav-item:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.nav-btn  {
+    font-weight: 500 !important;
+    color: #092834 !important;
+    border-color: #092834 !important;
+    position: relative !important;
+    background: #7FBD32 !important;
+}
+
+.nav-btn:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    background-color: #092834 !important;
+    color: #66B032 !important;
+}
+
+footer{
+    background-color:#092834;
+    color: white;
+}
+
+.footer-logo{
+    transform:scale(1.2);
+}
+
+footer a{
+    text-decoration:none;
+}
+
+/* ---------- Quick Links ---------- */
+
+.quick-links a{
+    display:block;
+    color:white;
+    padding:8px 0;
+    transition:.35s;
+}
+
+.quick-links a:hover{
+    color:#CBE432;
+    padding-left:12px;
+}
+
+.quick-links a i{
+    transition:.35s;
+}
+
+.quick-links a:hover i{
+    transform:translateX(6px);
+}
+
+/* ---------- Services ---------- */
+
+.services p{
+    cursor:pointer;
+    transition:.35s;
+}
+
+.services p:hover{
+    color:#CBE432;
+    transform:translateX(12px);
+}
+
+.services p i{
+    transition:.35s;
+}
+
+.services p:hover i{
+    transform: scale(1.2);
+}
+
+/* ---------- Contact ---------- */
+
+footer .fa-location-dot,
+footer .fa-phone,
+footer .fa-envelope,
+footer .fa-clock{
+    transition:.35s;
+}
+
+footer p:hover .fa-location-dot,
+footer p:hover .fa-phone,
+footer p:hover .fa-envelope,
+footer p:hover .fa-clock{
+    color:#CBE432 !important;
+    transform:scale(1.2);
+}
+
+/* ---------- Social Icons ---------- */
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    border:1px solid #555;
+    border-radius:50%;
+    margin-left:10px;
+    transition:.35s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-5px);
+    border-color:#CBE432;
+}
+
+/* ---------- Logo ---------- */
+
+.footer-logo:hover{
+    transform:scale(1.3) ;
+    transition:.4s;
+}
+
+.fa-facebook-f:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-instagram:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-linkedin-in:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-x-twitter:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.hero{
+     background-size: cover;
+      background:linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),url(menu-banner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 260px;
+}
+.card{
+    border: none !important;   
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+.card:hover{
+    transform: translateY(-5px);
+    transition: transform ease .3s , box-shadow .3s ease;
+   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* ---------- Category cards (clickable, jump to menu section) ---------- */
+
+.menu-cat-link{
+    text-decoration:none;
+    display:block;
+    cursor:pointer;
+}
+
+.breakfast{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://media.istockphoto.com/id/667898496/photo/idli-medu-vada-vadai-south-indian-breakfast.jpg?s=170667a&w=0&k=20&c=aEzX-eHuvIKxWA4ka5MbL9ERVDM4qfKjcHC88AsANRQ=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+.mc{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://static.vecteezy.com/system/resources/thumbnails/035/375/567/small_2x/ai-generated-dum-handi-chicken-biryani-is-prepared-in-an-earthen-or-clay-pot-called-haandi-popular-indian-non-vegetarian-food-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+.chinease{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://static.vecteezy.com/system/resources/thumbnails/032/245/469/small_2x/chinese-food-is-a-great-way-to-get-your-kids-to-eat-their-veggies-ai-generated-free-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+.desert{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://th.bing.com/th/id/OIP.TYfXwiA2CQyb37XY4m_c-gHaE6?w=282&h=187&c=7&r=0&o=7&pid=1.7&rm=3");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+.starters{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://th.bing.com/th/id/OIP.9nRBs-jaoM9m-7M76N6n5AHaFj?w=246&h=184&c=7&r=0&o=7&pid=1.7&rm=3");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+.juice{
+        background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.85) 0%,
+            rgba(0,0,0,0.45) 35%,
+            rgba(0,0,0,0) 50%
+        ),
+        url("https://th.bing.com/th/id/OIP.AQzO45DVmtbbmZdRzaifFwHaEu?w=258&h=180&c=7&r=0&o=7&pid=1.7&rm=3");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    border-radius: 10px;
+}
+
+/* ---------- Menu sections: offset for the sticky navbar when jumped to ---------- */
+
+#breakfast-section,
+#maincourse-section,
+#chinese-section,
+#starters-section,
+#dessert-section,
+#juice-section{
+    scroll-margin-top: 90px;
+}
+
+/* ---------- Food cards: fixed equal height for every card in every carousel ---------- */
+
+.owl-carousel .owl-stage{
+    display:flex;
+}
+
+.owl-carousel .owl-item{
+    display:flex;
+    height:auto;
+}
+
+.food-card{
+    background:#fff;
+    border:none !important;
+    border-radius:15px;
+    overflow:hidden;
+    margin:10px;
+    transition:.4s;
+    cursor:pointer;
+    width:100%;
+    height:420px;
+    display:flex;
+    flex-direction:column;
+}
+
+.food-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+.food-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.food-card .card-body{
+    padding:18px 16px;
+    text-align:center;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    min-height:0;
+}
+
+/* Food name stays on a single line; extra letters become "..." */
+.food-card h5{
+    margin-bottom:10px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.food-card p{
+    color:#666;
+    font-size:14px;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    margin-bottom:8px;
+}
+
+/* ---------- Carousel navigation arrows: big, colourful, animated ---------- */
+
+.owl-carousel{
+    padding: 0 55px;
+}
+
+.owl-carousel .owl-nav{
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    transform:translateY(-50%);
+    display:flex;
+    justify-content:space-between;
+    pointer-events:none;
+    padding:0 5px;
+}
+
+.owl-carousel .owl-nav button.owl-prev,
+.owl-carousel .owl-nav button.owl-next{
+    pointer-events:auto;
+    width:55px !important;
+    height:55px !important;
+    border-radius:50% !important;
+    background:linear-gradient(135deg, #f2b705, #66B032) !important;
+    color:#fff !important;
+    font-size:28px !important;
+    line-height:55px !important;
+    display:flex !important;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,.3);
+    transition:.3s ease;
+    margin:0 !important;
+}
+
+.owl-carousel .owl-nav button.owl-prev span,
+.owl-carousel .owl-nav button.owl-next span{
+    position:relative;
+    top:-2px;
+}
+
+.owl-carousel .owl-nav button.owl-prev:hover,
+.owl-carousel .owl-nav button.owl-next:hover{
+    background:linear-gradient(135deg,#66B032, #f2b705) !important;
+    transform: rotate(-5deg);
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.owl-carousel .owl-nav button.owl-prev:active,
+.owl-carousel .owl-nav button.owl-next:active{
+    transform:scale(0.95);
+} 
+
+/* ---------- Nutrition Modal ---------- */
+
+.nutri-modal-content{
+    border-radius:15px;
+    border:none;
+    font-family: "Saira Stencil";
+}
+
+.nutri-modal-content .modal-header{
+    background: linear-gradient(180deg, #ffffff 0%,#66B032 100%);
+    border-bottom: 1px solid brown;
+    border-radius:15px 15px 0 0;
+}
+
+.nutri-modal-content .modal-title{
+    color:brown;
+    font-weight:700;
+}
+
+.nutri-img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.nutri-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:14px;
+    margin-top:10px;
+}
+
+.nutri-box{
+    background:#faf7ee;
+    border:1px solid #eee0c0;
+    border-radius:12px;
+    padding:14px;
+    text-align:center;
+    transition:.3s;
+}
+
+.nutri-box:hover{
+    background:#66B032;
+    transform:translateY(-3px);
+}
+
+.nutri-box i{
+    color:brown;
+    font-size:22px;
+    display:block;
+    margin-bottom:6px;
+}
+
+.nutri-label{
+    display:block;
+    font-size:14px;
+    color:#666;
+}
+
+.nutri-value{
+    display:block;
+    font-size:18px;
+    font-weight:700;
+    color:#222;
+}
+.text-dange{
+    color: #347B98;
+}
+h5{
+color: #3A7361 !important;
+}
+.card-body{
+    background-color: #ECF2BA;
+}
+.modal-content{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.modal-body{
+    background:#ECF2BA;
+}
+
+.modal .form-control,
+.modal .form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+.modal .form-control:focus,
+.modal .form-select:focus{
+    border-color:#66B032;
+    box-shadow:0 0 8px rgba(102,176,50,.35);
+}

@@ -1,0 +1,577 @@
+body{
+     background-image:
+        linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("https://tse4.mm.bing.net/th/id/OIP.SuaSGwMcsTzl1MI9wJnwSAAAAA?r=0&pid=ImgDet&w=177&h=177&c=7&o=7&rm=3");
+        background-repeat: repeat;
+}
+.nav-item {
+    font-size: medium;
+    font-weight: 500;
+    color: #092834;
+    border-radius: 10px;
+    
+text-decoration: none;
+}
+.navbar{
+    background-color: #66B032;
+    
+}
+.nav-item:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.nav-btn  {
+    font-weight: 500 !important;
+    color: #092834 !important;
+    border-color: #092834 !important;
+    position: relative !important;
+    background: #7FBD32 !important;
+}
+
+.nav-btn:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    background-color: #092834 !important;
+    color: #66B032 !important;
+}
+.cd{
+    border-radius: 15px !important;
+    border-color: transparent !important;
+     box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.connect .card{
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.contact-icon{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#ececec;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.contact-icon i{
+    color:crimson;
+    font-size:28px;
+}
+
+@media (max-width:991px){
+    .connect h1{
+        text-align:center;
+        margin-bottom:20px;
+    }
+}
+
+@media (max-width:576px){
+    .card-body{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .ms-3{
+        margin-left:0 !important;
+        margin-top:15px;
+    }
+
+    .contact-icon{
+        margin:0 auto;
+    }
+
+    .connect h1{
+        font-size:2rem;
+    }
+}
+footer{
+    background-color:#092834;
+    color: white;
+}
+
+.footer-logo{
+    transform:scale(1.2);
+}
+
+footer a{
+    text-decoration:none;
+}
+
+/* ---------- Quick Links ---------- */
+
+.quick-links a{
+    display:block;
+    color:white;
+    padding:8px 0;
+    transition:.35s;
+}
+
+.quick-links a:hover{
+    color:#CBE432;
+    padding-left:12px;
+}
+
+.quick-links a i{
+    transition:.35s;
+}
+
+.quick-links a:hover i{
+    transform:translateX(6px);
+}
+
+/* ---------- Services ---------- */
+
+.services p{
+    cursor:pointer;
+    transition:.35s;
+}
+
+.services p:hover{
+    color:#CBE432;
+    transform:translateX(12px);
+}
+
+.services p i{
+    transition:.35s;
+}
+
+.services p:hover i{
+    transform: scale(1.2);
+}
+
+/* ---------- Contact ---------- */
+
+footer .fa-location-dot,
+footer .fa-phone,
+footer .fa-envelope,
+footer .fa-clock{
+    transition:.35s;
+}
+
+footer p:hover .fa-location-dot,
+footer p:hover .fa-phone,
+footer p:hover .fa-envelope,
+footer p:hover .fa-clock{
+    color:#CBE432 !important;
+    transform:scale(1.2);
+}
+
+/* ---------- Social Icons ---------- */
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    border:1px solid #555;
+    border-radius:50%;
+    margin-left:10px;
+    transition:.35s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-5px);
+    border-color:#CBE432;
+}
+
+/* ---------- Logo ---------- */
+
+.footer-logo:hover{
+    transform:scale(1.3) ;
+    transition:.4s;
+}
+
+
+.fa-facebook-f:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-instagram:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-linkedin-in:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+.fa-x-twitter:hover{
+    color: #CBE432;
+     transform:scale(1.2);
+     transition:.3s;
+}
+
+.reach-us{
+    background:#f8f9fa;
+}
+/* ===========================
+   CONTACT HERO
+=========================== */
+
+.contact-hero{
+    min-height:320px;
+    background:
+    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.contact-hero h1{
+    letter-spacing:2px;
+}
+
+.contact-hero p{
+    max-width:750px;
+    margin:auto;
+}
+
+
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact-info{
+    background: transparent;
+}
+
+
+/* ===========================
+   CONTACT CARDS
+=========================== */
+
+.contact-card{
+
+    width:100%;
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,
+    #ffffff 0%,
+    #B2D732 45%,
+   #66B032 100%);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    transition:.4s;
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.contact-card h4{
+
+    color:#347B98;
+    margin-bottom:18px;
+    font-weight:700;
+}
+
+.contact-card p{
+
+    color:#444;
+    line-height:1.8;
+}
+
+
+/* ===========================
+   ICON
+=========================== */
+
+.contact-circle{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,
+    #347B98,
+    #072936);
+
+    box-shadow:0 10px 25px #347B98;
+
+    transition:.4s;
+}
+
+.contact-card:hover .contact-circle{
+
+    transform:rotate(360deg) scale(1.08);
+}
+
+.contact-circle i{
+
+    color:white;
+    font-size:34px;
+}
+
+
+/* ===========================
+   CONTACT FORM
+=========================== */
+
+.contact-form{
+
+    width:100%;
+    height:100%;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:linear-gradient(135deg,
+    #ffffff,
+    #fff9d8);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.contact-form h2{
+
+    color:brown;
+}
+
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-control{
+
+    border-radius:10px;
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+.form-control:focus{
+
+    border-color:crimson;
+    box-shadow:0 0 10px rgba(220,20,60,.25);
+}
+
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.send-btn{
+
+     font-weight: 500 !important;
+    color: #092834 !important;
+    border-color: #092834 !important;
+    position: relative !important;
+    background: #7FBD32 !important;
+}
+
+.send-btn:hover{
+   transform: scale(1.1);
+    transition: 0.3s;
+    background-color: #092834 !important;
+    color: #66B032 !important;
+}
+
+
+/* ===========================
+   MAP
+=========================== */
+
+.map-card{
+
+    width:100%;
+    height:100%;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+}
+
+.map-card iframe{
+
+    width:100%;
+    height:100%;
+    min-height:560px;
+    display:block;
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:991px){
+
+.contact-hero{
+
+    min-height:260px;
+
+    background-attachment:scroll;
+}
+
+.contact-hero h1{
+
+    font-size:2.8rem;
+}
+
+.contact-form{
+
+    padding:30px;
+}
+
+.map-card{
+
+    margin-top:20px;
+}
+
+.map-card iframe{
+
+    min-height:420px;
+}
+
+.contact-card{
+
+    margin-bottom:5px;
+}
+
+}
+
+
+@media (max-width:767px){
+
+.contact-hero{
+
+    min-height:220px;
+}
+
+.contact-hero h1{
+
+    font-size:2.2rem;
+}
+
+.contact-hero p{
+
+    font-size:15px;
+}
+
+.contact-card{
+
+    text-align:center;
+}
+
+.contact-card h4{
+
+    font-size:22px;
+}
+
+.contact-card p{
+
+    font-size:15px;
+}
+
+.contact-circle{
+
+    width:75px;
+    height:75px;
+}
+
+.contact-circle i{
+
+    font-size:28px;
+}
+
+.contact-form{
+
+    padding:22px;
+}
+
+.contact-form h2{
+
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.send-btn{
+
+    width:100%;
+}
+
+.map-card iframe{
+
+    min-height:320px;
+}
+
+}
+
+
+@media (max-width:575px){
+
+.contact-hero{
+
+    padding:70px 15px;
+}
+
+.contact-hero h1{
+
+    font-size:2rem;
+}
+
+.contact-card{
+
+    border-radius:18px;
+}
+
+.contact-form{
+
+    border-radius:18px;
+}
+
+.map-card{
+
+    border-radius:18px;
+}
+
+}
+.modal-content{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.modal-body{
+    background:#ECF2BA;
+}
+
+.modal .form-control,
+.modal .form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+.modal .form-control:focus,
+.modal .form-select:focus{
+    border-color:#66B032;
+    box-shadow:0 0 8px rgba(102,176,50,.35);
+}
